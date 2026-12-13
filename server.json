@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dacryoserum/sesame",
+  "title": "Sésame — Desktop App Licensing",
+  "description": "Manage license keys, device activations and checkout links for macOS, Windows and Linux apps.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sesamekeys.dev/en/docs/agents",
+  "repository": {
+    "url": "https://github.com/Dacryoserum/sesame-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sesamekeys.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Enter Bearer followed by a space and your Sésame secret API key. Start with a test key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
