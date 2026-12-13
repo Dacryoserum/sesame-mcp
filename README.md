@@ -9,7 +9,7 @@ This repository contains the [registry manifest](server.json) and client configu
 | Transport | Streamable HTTP |
 | URL | `https://api.sesamekeys.dev/mcp` |
 | Authorization header | `Bearer <your Sésame secret API key>` |
-| Registry name | `io.github.dacryoserum/sesame` |
+| Registry name | `io.github.Dacryoserum/sesame` |
 
 ## Connect in test mode
 

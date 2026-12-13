@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.dacryoserum/sesame",
+  "name": "io.github.Dacryoserum/sesame",
   "title": "Sésame — Desktop App Licensing",
   "description": "Manage license keys, device activations and checkout links for macOS, Windows and Linux apps.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://sesamekeys.dev/en/docs/agents",
   "repository": {
     "url": "https://github.com/Dacryoserum/sesame-mcp",
